@@ -1,5 +1,9 @@
 {
   "cinema_plus": {
+    "1": {
+      "id": "d3e32da5-ceea-4530-8a3b-7846f0fe1f30",
+      "secret": "BeJ9v41N6Hth+M7IRlTort42p9DK/RYgTawkqNZVuzlNP8qX4yJyVLJG3VXslzsbQBVgrH6N33g"
+    },
     "2": {
       "id": "d5c64331-954b-47bc-85b0-272d801e1aab",
       "secret": "hF4co3EfLcapNuv+au8VxDv5KypYf8Y7FUqTgLzGVxgjgzbgDV0xG/2HVlH2OSp5EWSOOQVvQBj"
